@@ -10,3 +10,6 @@ Repository: https://github.com/ritikahirlekar69-cpu/C-project-
 stationary shop management system
 
 Repository: https://github.com/ritikahirlekar69-cpu/python-project-
+
+# FY-27 programming 
+https://github.com/ritikahirlekar69-cpu/FY-SEM-1-PROGRAMS.git
